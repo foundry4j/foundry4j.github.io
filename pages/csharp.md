@@ -6855,6 +6855,7 @@ permalink: /csharp
 * [Daemaged.Compression](https://github.com/damageboy/daemaged.compression)：将zlib、bzip、liblzma、lzo2和lz4本地压缩库合并到一个.NET封装器中。
 * [SuperCompressed](https://github.com/roy-t/SuperCompressed)：SuperCompressed是一个用于从图像创建超压缩纹理并将这些超压缩纹理转码为常见的DirectX、OpenGL和Vulkan像素格式的库。
 * [XZ.NET](https://github.com/RomanBelkov/XZ.NET)：XZ.NET是liblzma.dll的.NET封装器。
+* [Hpack](https://github.com/ringostarr80/hpack)：用C#编写的HTTP/2头压缩程序。
 
 ## 文件压缩
 
@@ -7740,6 +7741,7 @@ permalink: /csharp
 * [Iron Framework](https://github.com/megadotnet/ironframework)：领域驱动设计(DDD)、分层架构、面向切面编程(AOP)快速开发基础设施。
 * [DragonSpark Framework](https://github.com/DragonSpark/Framework)：基于Blazor的应用程序开发框架。
 * [Harmony Core](https://github.com/Synergex/HarmonyCore)：Harmony Core是一个框架，旨在帮助Synergy开发人员创建RESTful Web服务。
+* [Encina](https://github.com/dlrivada/Encina)：Encina是一个用于构建健壮的.NET应用程序的综合工具包。
 
 ## 权限管理系统
 
@@ -8969,6 +8971,7 @@ permalink: /csharp
 * [MADE.NET-UI](https://github.com/MADE-Apps/MADE.NET-UI)：一个基于Uno平台构建的UI组件库，支持Windows、Android、iOS和WebAssembly平台。
 * [RibbonSpace](https://github.com/wieslawsoltes/RibbonSpace)：适用于Uno Platform和WinUI 3的现代Office风格Ribbon。
 * [Uno.CodeGen](https://github.com/unoplatform/Uno.CodeGen)：Uno.CodeGen是一套用于在基于msbuild的项目中生成C#代码的工具。
+* [KumikoUI](https://github.com/TheEightBot/KumikoUI)：适用于.NET MAUI和Uno平台的Canvas绘制数据网格。
 
 ## WinUI
 
