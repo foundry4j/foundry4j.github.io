@@ -1317,6 +1317,7 @@ permalink: /csharp
 * [Eventfully](https://github.com/cfrenzel/Eventfully)：基于外发件箱模式的轻量级可靠消息传递框架。
 * [Mirage Queue](https://github.com/inova-notas/mirage-queue)：Mirage Queue是一个旨在提供消息代理优势而无需引入额外基础设施依赖的库。
 * [Resonance](https://github.com/kwaazaar/Resonance)：Resonance消息传递库，支持MSSQL和MySQL。
+* [SimdKafka](https://github.com/donet-org-cn/SimdKafka)：SimdKafka是用C#和.NET 10实现的独立消息Broker，直接在TCP上处理Kafka二进制协议。
 
 ## 消息队列库
 
@@ -2571,6 +2572,7 @@ permalink: /csharp
 * [CompreFace .NET SDK](https://github.com/exadel-inc/compreface-net-sdk)：CompreFace NET SDK让面部识别在你的应用中变得更加容易。
 * [SeetaFace6Sharp](https://github.com/SeetaFace6Sharp/SeetaFace6Sharp)：一个基于SeetaFace6的.NET离线人脸识别解决方案。
 * [ArcFaceSharp](https://github.com/Thxzzzzz/ArcFaceSharp)：ArcFaceSharp是ArcSoft虹软ArcFace 2.0 SDK的一个C#封装库。
+* [SimdFace](https://github.com/donet-org-cn/SimdFace)：SimdFace是面向.NET 10的本地人脸检测与1:1比对项目。
 
 ## 生物识别
 
@@ -3256,6 +3258,7 @@ permalink: /csharp
 * [LeanCorpus](https://github.com/jordansrowles/LeanCorpus)：一个.NET原生的全文搜索引擎。
 * [IndexEngine](https://github.com/jchristn/IndexEngine)：IndexEngine是一个轻量级的文档和文本索引平台。
 * [FullTextSearchQuery](https://github.com/SoftCircuits/FullTextSearchQuery)：FullTextSearchQuery是一个.NET类库，它将用户友好的搜索词转换为有效的Microsoft SQL Server全文搜索查询。
+* [TantivyDotNet](https://github.com/aminparsa18/TantivyDotNet)：用于Rust全文搜索引擎Tantivy的.NET惯用绑定。
 
 ## ORM
 
@@ -4810,6 +4813,7 @@ permalink: /csharp
 * [WebAppUK CoreLibraries](https://github.com/webappsuk/CoreLibraries)：该库包含Web Applications UK十多年来精心打造的大量实用工具，旨在简化企业级.NET解决方案的构建和部署。
 * [NExtra](https://github.com/danielsaidi/nextra)：NExtra是一个开源库，包含.NET Framework的扩展功能。
 * [DotCommon](https://github.com/cocosip/DotCommon)：DotCommon是一个面向.NET的通用基础类库。
+* [NetWasm.Libraries](https://github.com/zion-sati/NetWasm.Libraries)：.NET标准库，适用于NetWasm。
 
 ## 日期时间
 
@@ -6605,6 +6609,7 @@ permalink: /csharp
 * [NetBike.Xml](https://github.com/netbike/netbike.xml)：快速、灵活且高度可定制的XML序列化器，用于在.NET对象和XML之间进行转换。
 * [CerealBox](https://github.com/JonCanning/CerealBox)：动态XML/JSON序列化和XML/JSON动态解析器。
 * [GDSerializer](https://github.com/Carnagion/GDSerializer)：GDSerializer是一个XML序列化库，其开发时充分考虑了Godot的C# API。
+* [XmlEssentials](https://github.com/CloudNimble/XmlEssentials)：适用于.NET的UTF-8 XML读取器、写入器、DOM安全序列化器和AOT安全序列化器，提供System.Text.Json格式的API。
 
 ## YAML
 
@@ -6613,6 +6618,7 @@ permalink: /csharp
 * [SharpYaml](https://github.com/xoofx/SharpYaml)：SharpYaml是一个.NET库，它为.NET对象提供YAML解析器和序列化引擎，与CoreCLR兼容。
 * [Magic Chunks](https://github.com/magic-chunks/magic-chunks-dotnetcore)：Magic Chunks允许你转换JSON、XML和YAML文件。
 * [Yamlify](https://github.com/SwissLife-OSS/Yamlify)：一款高性能、兼容AOT的.NET YAML 1.2序列化器。
+* [Styml](https://github.com/sebastienros/styml)：Styml是一个用于.NET的YAML 1.2库。
 
 ## TOML
 
@@ -7742,6 +7748,7 @@ permalink: /csharp
 * [DragonSpark Framework](https://github.com/DragonSpark/Framework)：基于Blazor的应用程序开发框架。
 * [Harmony Core](https://github.com/Synergex/HarmonyCore)：Harmony Core是一个框架，旨在帮助Synergy开发人员创建RESTful Web服务。
 * [Encina](https://github.com/dlrivada/Encina)：Encina是一个用于构建健壮的.NET应用程序的综合工具包。
+* [ACLCore](https://github.com/ACLCore)：一个基于.NET 11+的模块化、可热插拔企业应用开发平台。
 
 ## 权限管理系统
 
@@ -8142,6 +8149,9 @@ permalink: /csharp
 * [Guinevere](https://github.com/MASS4ORG/Guinevere)：Guinevere是一个基于SkiaSharp构建的GPU加速即时模式GUI系统。
 * [Yak2D](https://github.com/AlzPatz/yak2d)：Yak2D框架能够创建交互式跨平台桌面2D图形应用程序。
 * [SkeleKit](https://github.com/IcySnex/SkeleKit)：SkeleKit适用于希望开发具有原生体验的iPhone和iPad应用，但又不想离开.NET生态系统或放弃熟悉的视图树、绑定、命令和ViewModel的C#开发人员。
+* [NetWasm.UI](https://github.com/matengo/NetWasm.UI)：一个无需反射、信号驱动的C#浏览器UI框架，使用NetWasm预先编译为WebAssembly。
+* [CuiSharp](https://github.com/slaveOftime/CuiSharp)：纯C#编写的桌面原生UI。
+* [AwAUI](https://github.com/AwAUI/AwAUI)：纯C#实现的跨平台自绘UI引擎。
 
 ## UI库
 
@@ -8437,6 +8447,7 @@ permalink: /csharp
 * [Fluence.Wpf](https://github.com/sintaxasn/Fluence.Wpf)：Fluence.Wpf是一个基于WinUI 3的现代主题和控件库。
 * [Maya WPF Dark Theme](https://github.com/ADN-DevTech/Maya-Net-Wpf-DarkScheme)：Maya .NET WPF暗黑主题。
 * [SyminUI](https://github.com/syminomega/SyminUI)：SyminUI是WPF的UI组件库，并使用称为C#UI的MVU设计模式进行UI搭建，默认样式为新拟态风格。
+* [NocturneTheme](https://github.com/Montago/NocturneTheme)：适用于.NET 10及更高版本WPF的深色主题。
 
 ## WPF图表库
 
@@ -8738,6 +8749,7 @@ permalink: /csharp
 * [GliderUI](https://github.com/mdgrs-mei/GliderUI)：基于Avalonia的跨平台PowerShell桌面GUI框架。
 * [Asv.Avalonia](https://github.com/asv-soft/asv-avalonia)：Asv.Avalonia是一个轻量级且功能全面的框架，用于构建基于Avalonia UI的跨平台应用程序。
 * [PropertyGenerator](https://github.com/zxbmmmmmmmmm/PropertyGenerator)：自动为Avalonia应用程序生成StyledProperty和DirectProperty。
+* [Spyglass](https://github.com/AIDotNet/Spyglass)：适用于Avalonia UI应用的开源进程外调试工具。
 
 ## Avalonia主题库
 
@@ -9182,6 +9194,8 @@ permalink: /csharp
 * [AvnAudio](https://github.com/carlfranklin/AvnAudio)：一个用于实时录制音频的Blazor组件，可实时提供音频缓冲区。
 * [BlazorInteractive](https://github.com/plbonneville/BlazorInteractive)：在.NET交互式笔记本中编译和渲染Razor组件。
 * [WebVella.BlazorTrace](https://github.com/WebVella/WebVella.BlazorTrace)：BlazorTrace是一款易于添加的库，可让你获取Blazor组件重新渲染和内存使用情况的详细信息，并将其与你创建的不同快照进行比较。
+* [BlazorVirtualTagBox](https://github.com/jluthi/BlazorVirtualTagBox)：一个专为.NET Blazor构建的虚拟标签框。
+* [Blazix](https://github.com/HGCollier/Blazix)：未样式化的Blazor基本元素和设计精美的组件，你可以将其复制到你的应用程序中。
 
 ## Blazor图表库
 
@@ -10566,6 +10580,7 @@ permalink: /csharp
 * [Jarilo](https://github.com/ninjah187/Jarilo)：.NET Standard 2.0命令行应用程序框架。
 * [Inquirer.cs](https://github.com/agolaszewski/Inquirer.cs)：一系列常用的交互式命令行用户界面。
 * [Cli.NET](https://github.com/scarletquasar/Cli.NET)：CLI.NET是一个用于快速创建命令行界面、命令监听器和脚本语言的库。
+* [AnyCLI](https://github.com/drmathias/anycli)：AnyCLI是一个源代码生成、原生AOT就绪的命令行框架。
 
 ## 命令行参数解析
 
@@ -11499,6 +11514,7 @@ permalink: /csharp
 * [C#ML](https://github.com/DevAndersen/csml)：C#ML是一种编程语言，旨在通过XML的强大语法提供C#的功能。
 * [Dassie Compiler](https://github.com/loschsoftware/dc)：Dassie编译器、项目系统和核心库。
 * [Lury](https://github.com/lury-lang/lury)：Lury是一种面向初学者的全新编程语言。
+* [V#](https://github.com/bluechiperic/vsharp)：V# .NET是一种形式化可验证的语言，针对智能体人工智能进行了优化。
 
 ## 编译器
 
@@ -11629,6 +11645,7 @@ permalink: /csharp
 * [Nkast.Wasm](https://github.com/nkast/Wasm)：Nkast.Wasm是一个高性能的Blazor WebAssembly库，可将Web丰富的多媒体和交互API直接引入你的C#项目。
 * [Wasm3DotNet](https://github.com/tana/Wasm3DotNet)：一个用于Wasm3 WebAssembly解释器的.NET绑定。
 * [NetWasm](https://github.com/zion-sati/NetWasm)：NetWasm将C#编译成独立的WebAssembly组件，不包含桌面.NET运行时环境。
+* [SharpFlare](https://github.com/sebastienros/SharpFlare)：使用C#/.NET构建Cloudflare Workers，并预先编译为WebAssembly。
 
 ## LLVM
 
@@ -12062,6 +12079,7 @@ permalink: /csharp
 * [Zepra Barcode Print](https://github.com/emrecavunt/zeprabarcodeprint)：使用WPF打印Zepra条形码。
 * [Library PDF Printer](https://github.com/PockyBum522/library-pdf-printer)：一种无需安装Adobe Reader即可在Windows系统上轻松打印PDF文件的方法。
 * [ZPLForge](https://github.com/chrishanzlik/ZPLForge)：ZPLForge库专为那些不想直接操作ZPL II或花费数小时阅读文档的用户而设计。
+* [Latiprimere](https://github.com/bananocraft-miner82/Latiprimere)：一个适用于.NET的跨平台打印库。
 
 ## 生物信息学
 
@@ -12444,6 +12462,7 @@ permalink: /csharp
 * [CSharp Dithering](https://github.com/mcraiha/CSharp-Dithering)：CSharp Dithering是一个C#实现的抖动算法库。
 * [OpenSlideSharp](https://github.com/IOL0ol1/OpenSlideSharp)：OpenSlide 4.x的.NET绑定。
 * [Imaging.Heif](https://github.com/FileOnQ/Imaging.Heif)：这是一个基于libheif的C#/.NET封装库，用于简化打开heic图像和检索缩略图的操作。
+* [MetadataSharp](https://github.com/sensboston/MetadataSharp)：用于图像元数据的完全托管的.NET库。
 
 ## 二维码
 
@@ -13254,6 +13273,7 @@ permalink: /csharp
 * [KiCad Sharp](https://github.com/UrielGuy/KiCad_sharp)：一个封装了KiCad部分功能的C#库。
 * [Fs.Fox.CAD](https://github.com/FsDiG/Fs.Fox.CAD)：Fs.Fox.CAD是面向Windows x64的.NET CAD二次开发基础类库。
 * [Design Automation .NET Library](https://github.com/Autodesk-Forge/design.automation-.net-library)：这是一个辅助库，提供用于执行与设计自动化相关的任务的辅助方法。
+* [NwcIO](https://github.com/IOExtend/NwcIO)：用于读取、写入和分析Autodesk Navisworks文件(.nwc、.nwd、.nwf)的.NET库和CLI工具，无需Navisworks。
 
 ## BIM
 
@@ -13487,6 +13507,7 @@ permalink: /csharp
 * [FenBrowser](https://github.com/FENBROWSER/fenbrowser)：FenBrowser是一个实验性的浏览器引擎，它从头开始实现了Web平台，HTML解析、CSS层叠和布局、GPU加速渲染以及自定义ECMAScript运行时。
 * [JsRuntimeAot](https://github.com/smourier/JsRuntimeAot)：这是一个兼容.NET 9+ AOT的封装器，它封装了Microsoft Chakra JavaScript引擎。
 * [NodeServices](https://github.com/koopla/NodeServices)：这个NuGet包提供了一种快速且可靠的方式，可以从.NET应用程序调用Node.js代码。
+* [Jaunt](https://github.com/AIDotNet/Jaunt)：一个完全托管的、与NativeAOT兼容的JavaScript引擎。
 
 ## CSS引擎
 
@@ -13710,6 +13731,7 @@ permalink: /csharp
 * [Binance.API.Csharp.Client](https://github.com/morpheums/Binance.API.Csharp.Client)：用于币安交易所API的C#.NET客户端。
 * [Binance](https://github.com/sonvister/Binance)：一个用于官方Binance Web API的.NET API库。
 * [Binance WebSocket API Client](https://github.com/Marfusios/binance-client-websocket)：这是Binance WebSocket API的C#实现。
+* [Axitor.Trading.Gateway](https://github.com/Axitor/Trading.Gateway)：一个适用于.NET 10的币安网关，专为交易机器人而构建。
 * [MtApi](https://github.com/vdemydiuk/mtapi)：MtApi提供了一个用于操作知名交易平台MetaTrader的.NET API。
 * [Kraken.Net](https://github.com/JKorf/Kraken.Net)：Kraken.Net是一个强类型客户端库，用于访问Kraken的REST和Websocket API。
 * [Bybit API Connectors](https://github.com/bybit-exchange/api-connectors)：用于连接Bybit API的库。
@@ -14843,6 +14865,7 @@ permalink: /csharp
 * [C# Tree Sitter](https://github.com/tree-sitter/csharp-tree-sitter)：此模块提供了C#对Tree Sitter解析库的绑定。
 * [.NET Tree Sitter](https://github.com/profMagija/dotnet-tree-sitter)：Tree Sitter的.NET绑定。
 * [Tree Sitter .NET](https://github.com/mariusgreuel/tree-sitter-dotnet-bindings)：为Tree Sitter解析库提供.NET绑定。
+* [TreeSitter.Managed](https://github.com/sensboston/TreeSitter.Managed)：一个完全托管的C#版Tree Sitter增量解析运行时。
 
 ## DSL
 
