@@ -288,6 +288,7 @@ permalink: /csharp
 * [EDI](#EDI)
 * [ELF](#ELF)
 * [HDF](#HDF)
+* [OFD](#OFD)
 * [vCards](#vCards)
 * [Outlook](#Outlook)
 * [Markdown](#Markdown)
@@ -854,6 +855,7 @@ permalink: /csharp
 * [Xer.DomainDriven](https://github.com/XerProjects/Xer.DomainDriven)：领域驱动设计实体和标记接口。
 * [DDD.Light](https://github.com/aksharp/DDD.Light)：.NET和MongoDB DDD开发工具包。
 * [DomainGuard](https://github.com/TuralSuleymani/DomainGuard)：用于DDD和Clean Architecture的轻量级高性能Guard子句库。
+* [DDDToolkit](https://github.com/DylanSnel/DDDToolkit)：用于移除.NET领域驱动设计中重复部分的源代码生成器。
 
 ## CQRS框架
 
@@ -1318,6 +1320,7 @@ permalink: /csharp
 * [Mirage Queue](https://github.com/inova-notas/mirage-queue)：Mirage Queue是一个旨在提供消息代理优势而无需引入额外基础设施依赖的库。
 * [Resonance](https://github.com/kwaazaar/Resonance)：Resonance消息传递库，支持MSSQL和MySQL。
 * [SimdKafka](https://github.com/donet-org-cn/SimdKafka)：SimdKafka是用C#和.NET 10实现的独立消息Broker，直接在TCP上处理Kafka二进制协议。
+* [NimBus](https://github.com/context-and-oss/NimBus)：NimBus是一个基于Azure服务总线的开源.NET集成平台。
 
 ## 消息队列库
 
@@ -3219,6 +3222,7 @@ permalink: /csharp
 * [MysticMind.PostgresEmbed](https://github.com/mysticmind/mysticmind-postgresembed)：MysticMind.PostgresEmbed是.NET应用程序的Postgres嵌入式数据库等效项。
 * [EsentSerialize](https://github.com/Const-me/EsentSerialize)：EsentSerialize是一个构建在Managed ESENT之上的C#序列化类库。
 * [VestPocket](https://github.com/pocketsol/VestPocket)：Vest Pocket是一个单文件持久化查找库，包含在一个纯.NET 8.0库中。
+* [DataVo](https://github.com/ArintonAkos/DataVo-DBMS)：适用于.NET 8、9和10的纯C#嵌入式数据库。
 
 ## 事件存储
 
@@ -3676,6 +3680,7 @@ permalink: /csharp
 * [Dapper.Easies](https://github.com/csc414/Dapper.Easies)：Dapper.Easies是基于Dapper非常轻量的ORM组件。
 * [Dapper FluentMap](https://github.com/rodri-oliveira-dev/Dapper-FluentMap)：FluentMap为使用Dapper的应用程序提供流式、强类型的映射。
 * [DapperUtility](https://github.com/Faithlife/DapperUtility)：Faithlife.Utility.Dapper是一个Dapper的实用程序库。
+* [Forget](https://github.com/davidedalcortivo/Forget)：Dapper之上的一个轻量级、感知提供商的扩展层。
 
 ## Repository
 
@@ -4814,6 +4819,7 @@ permalink: /csharp
 * [NExtra](https://github.com/danielsaidi/nextra)：NExtra是一个开源库，包含.NET Framework的扩展功能。
 * [DotCommon](https://github.com/cocosip/DotCommon)：DotCommon是一个面向.NET的通用基础类库。
 * [NetWasm.Libraries](https://github.com/zion-sati/NetWasm.Libraries)：.NET标准库，适用于NetWasm。
+* [BusterWood.Goodies](https://github.com/busterwood/Goodies)：为.NET提供了大量实用且免费的东西。
 
 ## 日期时间
 
@@ -4901,6 +4907,7 @@ permalink: /csharp
 * [DynamicBinder](https://github.com/jsakamoto/dynamicbinder)：该库允许你使用.NET的反射技术动态访问对象的方法、属性和字段，无论它们是否是私有成员。
 * [FastExpressionKit](https://github.com/vivainio/FastExpressionKit)：一个用于加快反射类操作速度的小型库。
 * [PhilosophicalMonkey](https://github.com/dburriss/PhilosophicalMonkey)：一个C#反射辅助库。
+* [ReflectionUtilities](https://github.com/ApmeM/ReflectionUtilities)：通过缓存反射操作来提高项目速度。
 
 ## 集合库
 
@@ -5373,7 +5380,7 @@ permalink: /csharp
 * [PatternMatching](https://github.com/johansson/PatternMatching)：一个简单的.NET库，带有扩展方法，允许你使用流式的语法进行模式匹配，而不是使用Switch或字典。
 * [CSharpEssentials](https://github.com/senrecep/CSharpEssentials)：CSharpEssentials是一个模块化的.NET NuGet生态系统，旨在在C#中连接面向对象编程和函数式编程。
 * [XSharpX](https://github.com/NICTA/xsharpx)：XSharpX是一个使用.NET语言进行函数式编程的通用库。
-* [FxKit](https://github.com/taxfyle/FxKit)：用于编写富有表现力的C#的函数式编程工具和Roslyn组件。
+* [FxKit](https://github.com/jeffijoe/FxKit)：用于编写富有表现力的C#的函数式编程工具和Roslyn组件。
 
 ## 函数式异常处理
 
@@ -5440,6 +5447,7 @@ permalink: /csharp
 * [N.SourceGenerators.UnionTypes](https://github.com/Ne4to/N.SourceGenerators.UnionTypes)：N.SourceGenerators.UnionTypes是一个C#源生成器，用于为可辨识联合类型自动生成一组辅助方法。
 * [Dusharp](https://github.com/kolebynov/Dusharp)：Dusharp是一个用于创建可区分联合类型的C#源代码生成器库。
 * [OneOf.TypeExtensions](https://github.com/biegehydra/OneOf.TypeExtensions)：一个增量式源代码生成器，为 OneOf类型创建类型化的扩展方法，以生成更易读、更健壮的代码。
+* [Unio](https://github.com/BenjaminAbt/Unio)：用于C#的高性能可区分联合类型。
 
 ## LINQ
 
@@ -5671,6 +5679,18 @@ permalink: /csharp
 * [GroupCacheDotNet](https://github.com/microsoft/GroupCacheDotNet)：小型C#缓存和缓存填充库。
 * [Open.Caching](https://github.com/Open-NET-Libraries/Open.Caching)：一套与DI/IoC无关的实用接口、实用程序和扩展，用于简化缓存的使用。
 * [LRUCache](https://github.com/tejacques/LRUCache)：一个轻量级的线程安全LRU缓存，适用于.NET。
+* [CacheOrchestrator](https://github.com/CacheOrchestrator/CacheOrchestrator)：CacheOrchestrator是一个用于.NET的多层缓存协调和同步失效库。
+* [ThoughtStuff.Caching](https://github.com/ThoughtStuff/ThoughtStuff.Caching)：为已配置的服务注入直通缓存。
+* [AutoCache](https://github.com/n-yousefi/AutoCache)：为高吞吐量的.NET应用程序提供可预测的过期时重新验证缓存和每个键的单次飞行协调。
+* [LruCacheNet](https://github.com/mwdavis84/LruCacheNet)：适用于.NET Standard的快速、通用、线程安全的最近最少使用(LRU)缓存。
+* [SearchableLRUCache](https://github.com/IslamTaleb11/SearchableLRUCache)：这是一个用C#实现的高性能内存可搜索缓存，它结合了LRU淘汰机制和自平衡AVL树，可实现快速的基于前缀的搜索。
+* [AybCache](https://github.com/arslanaybars/AybCache)：该库可帮助你使用面向切面的方法缓存服务响应。
+* [SimpleCache](https://github.com/DigitalRuby/SimpleCache)：SimpleCache消除了在.NET中正确配置缓存的麻烦和痛苦。
+* [RedisMemoryCacheInvalidation](https://github.com/cybermaxs/RedisMemoryCacheInvalidation)：由Redis PubSub支持的本地内存缓存失效。
+* [Memoizer](https://github.com/Gaweph/Memoizer)：易于使用的Memoize/Caching特性，用C#实现。
+* [InMemory Cache](https://github.com/bezzad/InMemory)：内存缓存，会尝试通过在过期前刷新来防止热门条目的缓存未命中。
+* [PersistentMemoryCache](https://github.com/joelweiss/PersistentMemoryCache)：基于Microsoft.Extensions.Caching.Memory和LiteDB的持久缓存。
+* [AspNetWebApi OutputCache Redis](https://github.com/bugthesystem/AspNetWebApi-OutputCache-Redis)：AspNetWebApi OutputCache的Redis缓存。
 
 ## 分布式缓存
 
@@ -5697,6 +5717,15 @@ permalink: /csharp
 * [RedisNearCache](https://github.com/magna-nz/redis-near-cache)：基于StackExchange.Redis的客户端缓存。
 * [Cachula](https://github.com/ne4ta/Cachula)：Cachula是一个灵活的.NET多层缓存库，专为现代分布式应用程序而设计。
 * [RedisCache.Core](https://github.com/hamed-shirbandi/RedisCache.Core)：一个简单的库，用于在.NET Core项目中使用Redis缓存。
+* [UnifiedRedisPlatform](https://github.com/microsoft/UnifiedRedisPlatform.Core)：UnifiedRedisPlatform是将多个Redis缓存整合到单个集群中的解决方案。
+* [CacheService](https://github.com/fernandoescolar/CacheService)：CacheService是一个简单快速的.NET Core双层缓存服务。
+* [Intelligent Cache](https://github.com/intelligenthack/intelligentcache)：该软件包实现了分布式缓存模式，目前支持单层和多层缓存，包括内存缓存和通过Redis进行的缓存。
+* [PolyCache](https://github.com/omid-ahmadpour/PolyCache)：PolyCache是一个轻量级、灵活的分布式缓存管理器，适用于.NET应用程序。
+* [Extensions.Caching.PostgreSQL](https://github.com/wullemsb/Extensions.Caching.PostgreSQL)：使用PostgreSQL实现IDistributedCache的分布式缓存。
+* [ServiceStackRedisCache](https://github.com/cnblogs/ServiceStackRedisCache)：使用ServiceStack.Redis实现Microsoft.Extensions.Caching.Distributed.IDistributedCache的分布式缓存。
+* [Kronos](https://github.com/lukasz-pyrzyk/Kronos)：Kronos是一个基于.NET Core的分布式内存缓存系统。
+* [AzureTableStorageCache](https://github.com/TerribleDev/AzureTableStorageCache)：使用Azure表存储来实现ASP.NET Core 1.0分布式缓存。
+* [SQLCache](https://github.com/ovicus/sqlcache)：针对分布式缓存的System.Runtime.Caching.ObjectCache的SQL实现。
 
 ## HTTP缓存
 
@@ -5711,6 +5740,8 @@ permalink: /csharp
 * [Tavis.HttpCache](https://github.com/tavis-software/Tavis.HttpCache)：HttpClient的私有HTTP缓存处理程序。
 * [Nancy.LightningCache](https://github.com/creamdog/Nancy.LightningCache)：为Nancy启用异步缓存。
 * [ResponseCache](https://github.com/BetimShala/ResponseCache)：ResponseCache是一个轻量级库，只需将ResponseCache属性添加到要缓存的端点，即可缓存API响应。
+* [HttpClient.Caching](https://github.com/thomasgalliker/HttpClient.Caching)：HttpClient的HTTP响应缓存。
+* [SmartCacheManager](https://github.com/mjebrahimi/SmartCacheManager)：SmartCacheManager是一个响应缓存模块，它缓存具有弹性和可变过期时间的对象，这对于缓存Web服务的结果和其他计算非常有用。
 
 ## 缓存管理器
 
@@ -6472,7 +6503,6 @@ permalink: /csharp
 * [DtronixPdf](https://github.com/Dtronix/DtronixPdf)：DtronixPdf是一个.NET 8.0库，用于通过PDFium库处理PDF的交互。
 * [PDFSharp](https://github.com/Didstopia/PDFSharp)：一个用于读取、写入和编辑PDF文件的.NET Standard 2.0库。
 * [ACadSharp.Pdf](https://github.com/DomCR/ACadSharp.Pdf)：用于从ACadSharp读取的DWG和DXF文件生成PDF文件的库。
-* [XiaoFeng.Ofd](https://github.com/zhuovi/XiaoFeng.Ofd)：OFD读写处理库，支持文档的生成、文档编辑、数字签名、文档合并、文档拆分、文档转换至PDF、文档查询等功能。
 * [PdfPig.Rendering.Skia](https://github.com/BobLd/PdfPig.Rendering.Skia)：跨平台库，用于使用SkiaSharp通过PdfPig将PDF文档渲染为图像，或将PDF页面中包含的图像提取为SkiaSharp图像。
 * [PdfReader](https://github.com/ComponentFactory/PdfReader)：在C#中快速加载和解析PDF格式。
 * [PdfDocumentParser](https://github.com/SergiyStoyan/PdfDocumentParser)：PdfDocumentParser是一个用于构建PDF解析器的.NET工具集。
@@ -6517,6 +6547,9 @@ permalink: /csharp
 * [DocnetExtended](https://github.com/talrand/DocnetExtended)：DocNetExtended是一个基于DocNet库的小型扩展库，旨在从PDF中提取可读顺序的文本。
 * [FreeDF](https://github.com/IEvangelist/FreeDF)：一款用C#/.NET编写的免费PDF编辑器和PDF 2.0引擎。
 * [SumatraPDFWrapper](https://github.com/svishnevsky/SumatraPDFWrapper)：SumatraPDFWrapper项目允许使用SumatraPDF工具打印PDF文件。
+* [PDF4NET](https://github.com/pdf4dev-solutions/pdf4net)：PDF4NET是一个.NET库，用于从任何.NET应用程序动态生成和导入PDF文档。
+* [MiPDFlib](https://github.com/Mibuw/miPDFlib)：适用于.NET的开源PDF库。
+* [OnePDF](https://github.com/recursive-ai-oss/onepdf-csharp)：一个纯托管的.NET PDF库，可以读取、修复、编辑、签名和创建PDF，并按阅读顺序提取文本。
 
 ## PPT
 
@@ -6660,6 +6693,11 @@ permalink: /csharp
 * [PureHDF](https://github.com/Apollo3zehn/PureHDF)：一个纯C#库，无需原生依赖，使读取和写入HDF5文件非常容易。
 * [Hdf5DotnetTools](https://github.com/reyntjesr/Hdf5DotnetTools)：一套用于在.NET环境中读写HDF5文件的工具集。
 * [HDF.PInvoke](https://github.com/HDFGroup/HDF.PInvoke)：HDF.PInvoke是HDF5 C API的PInvoke签名集合。
+
+## OFD
+
+* [XiaoFeng.Ofd](https://github.com/zhuovi/XiaoFeng.Ofd)：OFD读写处理库，支持文档的生成、文档编辑、数字签名、文档合并、文档拆分、文档转换至PDF、文档查询等功能。
+* [NetOfd](https://github.com/sdhzth/ofdrwnet)：NetOfd是OFDRW的.NET跨平台移植版本。
 
 ## vCards
 
@@ -7149,6 +7187,7 @@ permalink: /csharp
 
 * [IdempotentAPI](https://github.com/ikyriak/IdempotentAPI)：一个.NET库，它使用ASP.NET Core特性处理HTTP写入操作，这些操作对于给定的请求数据和幂等键只能影响一次。
 * [ToolGood.AntiDuplication](https://github.com/toolgood/ToolGood.AntiDuplication)：ToolGood.AntiDuplication是一款轻量级防重复提交组件。
+* [Idempwanna](https://github.com/Palisar/Idempwanna)：Idempwanna是ASP.NET项目的一种抽象幂等性功能。
 
 ## 多租户
 
@@ -7565,6 +7604,7 @@ permalink: /csharp
 * [Backend Frontend Template](https://github.com/mccsoft/backend-frontend-template)：这是一个用于设置后端ASP.NET Core项目和前端React的模板。
 * [Scaffold](https://github.com/aussieBIMguru/Scaffold)：Scaffold用作新开发的起点。
 * [NETCoreAPIBoilerplate](https://github.com/bervProject/NETCoreAPIBoilerplate)：.NET Core Web API样板。
+* [ChilliCoreTemplate](https://github.com/BlueChilli/ChilliCoreTemplate)：用于克隆新项目的基础项目。
 
 ## 后台管理系统
 
@@ -7946,6 +7986,7 @@ permalink: /csharp
 * [BlogEngine](https://github.com/moritzmla/BlogEngine)：一个简单的开源博客引擎，用ASP.NET Core 3.1编写。
 * [SpaceForum](https://github.com/Carapacik/SpaceForum)：SpaceForum是一个响应迅速、服务器端渲染的社区论坛，支持深度讨论、实用解答和周到的版主管理。
 * [Behlog](https://github.com/imaun/behlog)：Behlog是一款简单易用、功能强大的.NET Core内容管理系统。
+* [WillBoard](https://github.com/WillBoard/WillBoard)：WillBoard是一个开源的匿名论坛引擎。
 
 ## 项目管理
 
@@ -8152,6 +8193,8 @@ permalink: /csharp
 * [NetWasm.UI](https://github.com/matengo/NetWasm.UI)：一个无需反射、信号驱动的C#浏览器UI框架，使用NetWasm预先编译为WebAssembly。
 * [CuiSharp](https://github.com/slaveOftime/CuiSharp)：纯C#编写的桌面原生UI。
 * [AwAUI](https://github.com/AwAUI/AwAUI)：纯C#实现的跨平台自绘UI引擎。
+* [Goo](https://github.com/obselate/goo)：一个使用Vulkan渲染的声明式.NET GUI框架。
+* [eQuantic.UI](https://github.com/eQuantic/equantic-ui)：只需用C#编写一次组件，即可在Web上将其实现为DOM和CSS，或在macOS、iOS、Android和Windows上将其实现为GPU像素。
 
 ## UI库
 
@@ -8550,6 +8593,7 @@ permalink: /csharp
 * [WinAppDriver](https://github.com/kfrajtak/WinAppDriver)：用于WinForms应用的完整开源Selenium驱动，使用Windows自动化。
 * [WebFormsForCore](https://github.com/webformsforcore/WebFormsForCore)：WebFormsForCore是一个开源库，用于在ASP.NET Core上运行WebForms应用程序。
 * [Windows Forms Extensions](https://github.com/FlorianRappl/WinFormsX)：Windows Forms Extensions库的创建是为了为Windows Forms技术提供优雅且实用的功能。
+* [Majorsilence.Forms](https://github.com/majorsilence/Majorsilence.Forms)：适用于.NET的跨平台WinForms框架。
 
 ## WinForms主题库
 
@@ -8874,6 +8918,7 @@ permalink: /csharp
 * [NativeWebView](https://github.com/wieslawsoltes/NativeWebView)：NativeWebView为Avalonia提供了一个以原生WebView为先的控制栈，而无需捆绑Chromium。
 * [WebScene](https://github.com/wieslawsoltes/WebScene)：WebScene是一个原生组件运行时，用于将Web创建的体验引入Flutter、Uno平台、WPF、WinUI、Avalonia以及其他原生应用框架。
 * [LightTextEditorPlus](https://github.com/dotnet-campus/LightTextEditorPlus)：高控制的富文本布局库。
+* [AvaloniaRichEditor](https://github.com/centwon/AvaloniaRichEditor)：Avalonia的文档编辑控件。
 
 ## Avalonia选择器
 
@@ -9015,6 +9060,7 @@ permalink: /csharp
 * [Diga.WebView2](https://github.com/ITAgnesmeyer/Diga.WebView2)：WebView2包装器。
 * [.NET Chromium](https://github.com/devlooped/chromium)：适用于.NET 8+的Chromium。
 * [GeckoFX](https://github.com/priyank/GeckoFX)：GeckoFX是一个基于.NET的XULRunner封装库。
+* [CefGlue](https://github.com/Deon-Berlin/CefGlue)：CefGlue是Chromium Embedded Framework(CEF)的.NET绑定。
 
 ## Blazor
 
@@ -9089,6 +9135,7 @@ permalink: /csharp
 * [MD2RazorGenerator](https://github.com/jsakamoto/MD2RazorGenerator)：MD2RazorGenerator是一个用于Blazor的C#源代码生成器NuGet包，它可以将Markdown文件转换为Razor组件。
 * [VxFormGenerator](https://github.com/Aaltuj/VxFormGenerator)：VxFormGenerator是一个Blazor表单生成库。
 * [BlazorToolkit](https://github.com/devInstance/BlazorToolkit)：Blazor Toolkit是一套全面的工具集，旨在增强Blazor应用程序的开发。
+* [Blazor.TSRuntime](https://github.com/BlackWhiteYoshi/Blazor.TSRuntime)：改进的JSRuntime具有自动JS模块加载和缓存、编译时错误而不是运行时错误以及良好的IntelliSense指导。
 
 ## Blazor UI库
 
@@ -9261,6 +9308,7 @@ permalink: /csharp
 * [Kodo](https://github.com/Kodo-IDE/Kodo)：一款基于.NET构建的轻量级开源IDE，其灵感来源于VS Code和Zed等编辑器。
 * [Passenger](https://github.com/Zaneris/passenger)：一款受Rider启发、使用C#和Avalonia编写的C#和.NET集成开发环境。
 * [HexIDE](https://github.com/hexide-io/HexIDE)：一个开放、跨平台的Visual Basic 6和VBA集成开发环境。
+* [Codalus IDE](https://github.com/codalus-dev/codalus-ide)：适用于Windows、macOS和Linux的免费开源.NET IDE。
 
 ## 文本编辑器
 
@@ -9286,6 +9334,7 @@ permalink: /csharp
 * [Notepad#](https://github.com/Hexman768/Notepad-Sharp)：Notepad#是一款通用文本编辑器，支持多种编程语言进行代码编辑。
 * [MarkLeaf](https://github.com/zhuanshunjishi2017/markleaf)：MarkLeaf这是一个原生轻量化Markdown可视化编辑器。
 * [MDNote](https://github.com/Lahai-Roi/MDNote)：像记事本一样轻快敏捷的Windows Markdown与TXT编辑器。
+* [AwA.Code](https://github.com/AwAUI/AwA.Code)：一个使用.NET 11、AwAUI和AwA.Arc构建的原生桌面代码编辑器。
 
 ## MVVM框架
 
@@ -10181,6 +10230,7 @@ permalink: /csharp
 * [Eventbrite.NET](https://github.com/penguinboy/Eventbrite.NET)：Eventbrite.NET是活动管理网站eventbrite.com的一个API封装库。
 * [AppleMusicAPI.NET](https://github.com/MattPress/AppleMusicAPI.NET)：AppleMusicAPI.NET是Apple Music API的.NET封装库。
 * [10MinuteMail.Net](https://github.com/Zaczero/10MinuteMail.net)：10minutemail.net的简单HTTP API封装。
+* [PhoenixReadApi](https://github.com/LanZhan-Harmony/PhoenixReadApi)：PhoenixReadApi是一个面向.NET 11的现代化、轻量级红果短剧客户端类库。
 
 ## Twitter
 
@@ -10581,6 +10631,7 @@ permalink: /csharp
 * [Inquirer.cs](https://github.com/agolaszewski/Inquirer.cs)：一系列常用的交互式命令行用户界面。
 * [Cli.NET](https://github.com/scarletquasar/Cli.NET)：CLI.NET是一个用于快速创建命令行界面、命令监听器和脚本语言的库。
 * [AnyCLI](https://github.com/drmathias/anycli)：AnyCLI是一个源代码生成、原生AOT就绪的命令行框架。
+* [CmdStarter](https://github.com/CyberInternauts/CmdStarter)：CmdStarter将纯C#代码转换为基于System.CommandLine 2.0.14构建的命令行界面。
 
 ## 命令行参数解析
 
@@ -10887,6 +10938,7 @@ permalink: /csharp
 * [Ever.y](https://github.com/mlowijs/every)：Ever.y是一个适用于.NET的流式API作业调度引擎。
 * [SharpWorker](https://github.com/falahati/SharpWorker)：SharpWorker是一个多平台执行环境和辅助库，用于执行计划任务和API控制的任务。
 * [Cronlight](https://github.com/mkokkerametla/Cronlight)：Quartz.NET的可嵌入仪表板和API。
+* [BackWave](https://github.com/Back-Wave/BackWave)：适用于.NET的确定性后台作业，采用简单方法，利用源代码生成器，无需运行时反射。
 
 ## Cron
 
@@ -11515,6 +11567,7 @@ permalink: /csharp
 * [Dassie Compiler](https://github.com/loschsoftware/dc)：Dassie编译器、项目系统和核心库。
 * [Lury](https://github.com/lury-lang/lury)：Lury是一种面向初学者的全新编程语言。
 * [V#](https://github.com/bluechiperic/vsharp)：V# .NET是一种形式化可验证的语言，针对智能体人工智能进行了优化。
+* [VSharp](https://github.com/Funcieq/VSharp)：V#是一种解释型编程语言。
 
 ## 编译器
 
@@ -11561,6 +11614,7 @@ permalink: /csharp
 * [TypeScript .NET](https://github.com/stepwisehq/typescript-dotnet)：这是一个基于Go TypeScript编译器的C#移植版本，具有项目检查、普通程序输出和真正的语言服务器功能。
 * [UniversalToolchain](https://github.com/Misha1302/UniversalToolchain)：UniversalToolchain是一个.NET编译器和运行时框架，用于从包拥有的功能、贡献、类型化工件转换、后端和运行时提供程序组合语言实现。
 * [MrKWatkins.Ast](https://github.com/MrKWatkins/Ast)：用于构建编译器使用的抽象语法树的库。
+* [Zero C#](https://github.com/OnurGumus/zero-csharp)：Zero C#是一个零模式C#/F#编译器与运行库项目。
 
 ## 解释器
 
@@ -12357,6 +12411,7 @@ permalink: /csharp
 * [MvvmCodeGenerator](https://github.com/damienaicheh/MvvmCodeGenerator)：适用于.NET的MVVM代码生成器工具。
 * [T4Immutable](https://github.com/xaviergonz/T4Immutable)：T4Immutable是一个用于C# .NET应用程序的T4模板，它为不可变类生成代码。
 * [DPB](https://github.com/Senparc/DPB)：DPB是一款允许开发人员自动生成项目代码的工具。
+* [MMA CLI](https://github.com/mma1979/mma-cli)：MMA CLI是一个用于ASP.NET Core API的.NET 10代码生成器和可视化架构设计器。
 
 ## 图像处理
 
@@ -12463,6 +12518,7 @@ permalink: /csharp
 * [OpenSlideSharp](https://github.com/IOL0ol1/OpenSlideSharp)：OpenSlide 4.x的.NET绑定。
 * [Imaging.Heif](https://github.com/FileOnQ/Imaging.Heif)：这是一个基于libheif的C#/.NET封装库，用于简化打开heic图像和检索缩略图的操作。
 * [MetadataSharp](https://github.com/sensboston/MetadataSharp)：用于图像元数据的完全托管的.NET库。
+* [OneImage](https://github.com/recursive-ai-oss/oneimage-csharp)：一个纯托管的.NET图像库。
 
 ## 二维码
 
@@ -12736,6 +12792,7 @@ permalink: /csharp
 * [SoundIOSharp](https://github.com/crojewsk/SoundIOSharp)：用于音频输入和输出的C# .NET跨平台库。
 * [NVLC](https://github.com/spencerhakim/nVLC)：libVLC的.NET封装库。
 * [FluentCeVIOWrapper](https://github.com/InuInu2022/FluentCeVIOWrapper)：适用于.NET 7/.NET Standard 2.0的CeVIO API的封装库和集成IPC服务器。
+* [Duack](https://github.com/ultimateownsz/Duack)：一个面向MonoGame、KNI和FlatRedBall游戏的以代码为先的音频库。
 
 ## 视频库
 
@@ -12757,6 +12814,7 @@ permalink: /csharp
 * [VideoInputSharp](https://github.com/shimat/videoinputsharp)：VideoInputSharp是.NET Framework中videoInput库的封装器。
 * [SharpMP4](https://github.com/jimm98y/SharpMP4)：一款简单轻便的MP4/FMP4/MOV/M4V读写器。
 * [Knuckleball](https://github.com/jimevans/knuckleball)：Knuckleball是优秀的mp4v2库的.NET封装库。
+* [VisioForge .NET SDK](https://github.com/visioforge/.Net-SDK-s-samples)：视频捕获SDK、视频编辑SDK、媒体播放器SDK、媒体块SDK、视频指纹识别SDK。
 
 ## 视频通讯
 
@@ -13187,7 +13245,7 @@ permalink: /csharp
 
 * [ManagedNativeWifi](https://github.com/emoacht/ManagedNativeWifi)：ManagedNativeWifi是Native Wifi API的一个托管实现。
 * [SimpleWifi](https://github.com/DigiExam/simplewifi)：SimpleWifi是一个用C#编写的.NET 4库，用于管理Windows中的Wi-Fi连接。
-* [System.Device.Wifi](https://github.com/nanoframework/System.Device.Wifi)：..NET nanoFramework系统设备WiFi类库。
+* [System.Device.Wifi](https://github.com/nanoframework/System.Device.Wifi)：.NET nanoFramework系统设备WiFi类库。
 * [Wi-Fi Framework](https://www.btframework.com/wififramework.htm)：Wi-Fi Framework是一个SDK，可以方便地在Windows平台上访问Wi-Fi功能。
 
 ## XBee
@@ -14684,6 +14742,7 @@ permalink: /csharp
 * [ProbabilisticDataStructures](https://github.com/mattlorimor/ProbabilisticDataStructures)：一个用于C#的概率数据结构库。
 * [LockFreeDoublyLinkedList](https://github.com/c7hm4r/LockFreeDoublyLinkedList)：C#中无锁双向链表的实现。
 * [FriendlyCSharp.Databases](https://github.com/inmem/FriendlyCSharp.Databases)：一个跨平台的C#数据结构库。
+* [StructForge](https://github.com/FurkanKirat/structforge)：StructForge是一个高性能、零分配内存的数据结构库，适用于.NET和Unity。
 
 ## 图
 
