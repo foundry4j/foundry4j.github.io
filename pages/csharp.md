@@ -4470,6 +4470,7 @@ permalink: /csharp
 * [CryptoCsharp](https://github.com/nagilum/cryptocsharp)：一个小型C#库，用于使用对称(AES)和非对称(RSA)算法对数据进行加密和解密。
 * [EncryptionLib](https://github.com/HansHinnekint/EncryptionLib)：EncryptionLib库用于对字符串进行基本的AES加密，生成和使用一次性密码，序列化和加密对象。
 * [MayMeow.Cryptography](https://github.com/maymeow/MayMeow.Cryptography)：.NET加密库的封装。
+* [EasyCrypto](https://github.com/stanac/EasyCrypto)：该库的主要目标是使几乎没有或完全没有密码学知识的用户能够以简单安全的方式加密和解密数据，以及处理密码和随机值。
 
 ## 密码库
 
@@ -4562,6 +4563,7 @@ permalink: /csharp
 * [Minisign.Net](https://github.com/bitbeans/minisign-net)：Minisign.Net是Minisign的.NET移植版。
 * [SignNow.NET](https://github.com/signnow/SignNow.NET)：SignNow.Net是SignNow API的官方.NET 4.6.2+和.NET Standard类库。
 * [SimpleSign](https://github.com/eupassarin/simplesign)：SimpleSign是一个用于创建和验证PAdES(ETSI EN 319 142)、CAdES(ETSI EN 319 122)和XAdES(ETSI EN 319 132)数字签名的.NET库。
+* [ePassportLibrary](https://github.com/sylvain-prevost/ePassportLibrary)：用于简化电子护照数据(证书、人脸、指纹等)解码/编码/验证的C#库。
 
 ## 工具库
 
@@ -5565,6 +5567,10 @@ permalink: /csharp
 * [Typely](https://github.com/typely-io/Typely)：利用流式的API释放领域原语创建的强大功能。
 * [Argument](https://github.com/ashmind/Argument)：本项目包含一个名为Argument的类，用于参数验证/保护方法。
 * [Ngval](https://github.com/alisabzevari/ngval)：AngularJS的ASP.NET MVC验证。
+* [Validated](https://github.com/code-dispenser/Validated)：一个现代化、功能齐全、高度可组合的.NET验证库。
+* [ValiCraft](https://github.com/hquinn/ValiCraft)：一个高性能的.NET验证库，它使用源代码生成器在编译时构建快速、无分配的验证逻辑。
+* [FluentSpecification](https://github.com/dzfweb/FluentSpecification)：一个用于.NET的小型验证库，它使用流式接口，并采用规范模式来构建验证。
+* [SpecExpress](https://github.com/rbell/SpecExpress)：流式验证框架。
 
 ## 对象映射
 
@@ -7150,6 +7156,7 @@ permalink: /csharp
 * [HoneyBear.HalClient](https://github.com/eoin55/HoneyBear.HalClient)：一个轻量级的.NET客户端，用于浏览和使用HAL API。
 * [HalClient.Net](https://github.com/wis3guy/HalClient.Net)：一个简化与响应application\hal+json媒体类型的API交互的库。
 * [Sciensoft.Hateoas](https://github.com/sciensoft/hateoas)：一个帮助您使用流式语言和Lambda表达式配置ASP.NET Core RESTful/Web API以实现HATEOAS的库。
+* [Munisio](https://github.com/sander1095/munisio)：一个现代化的.NET HATEOAS库，用于减少客户端验证。
 
 ## API版本控制
 
@@ -8864,6 +8871,7 @@ permalink: /csharp
 * [StreamMark](https://github.com/AtomUICommunity/StreamMark)：为Avalonia构建的高性能流式Markdown渲染，专为AI聊天客户端而设计。
 * [LuYao.Avalonia](https://github.com/coderbusy/luyao-avalonia)：LuYao.Avalonia是一个为Avalonia UI框架提供的实用控件和行为库。
 * [FluentAvalonia.ProgressRing](https://github.com/ymg2006/FluentAvalonia.ProgressRing)：模板控件库，为FluentAvalonia添加了新的可自定义WinUI进度环。
+* [AppShell.Avalonia](https://github.com/dushegubka/AppShell.Avalonia)：AppShell.Avalonia是一个用于使用Avalonia 12和.NET 11构建的应用程序的导航库。
 
 ## Avalonia图表库
 
@@ -9901,6 +9909,7 @@ permalink: /csharp
 * [Pedantic](https://github.com/JoAnnP38/Pedantic)：Pedantic是一款国际象棋引擎，旨在通过众多UCI国际象棋客户端进行标准国际象棋对弈。
 * [Queem](https://github.com/ribtoks/Queem)：用C#编写的极简主义人工智能国际象棋游戏，以及用WPF编写的用户界面。
 * [Moonforge Chess](https://github.com/3583Bytes/Moonforge-Chess)：用C#/.NET 10写的兼容UCI的国际象棋引擎。
+* [Chess Movements Validator](https://github.com/antdimot/chess-movement-validator)：用C#编写的国际象棋引擎验证器。
 
 ## 虚拟现实
 
@@ -10674,6 +10683,7 @@ permalink: /csharp
 * [Odin](https://github.com/crmckenzie/Odin)：Odin是一个.NET库，它提供了一个基于约定的命令行解析器。
 * [CommandLineArgsGenerator](https://github.com/xb-bx/CommandLineArgsGenerator)：用于生成命令行参数解析器的源代码生成器。
 * [NullLib.CommandLine](https://github.com/SlimeNull/NullLib.CommandLine)：NullLib.CommandLine是一个C#/.NET库，用于通过命令行字符串方便快捷地调用C#中定义的方法。
+* [MGR.CommandLineParser](https://github.com/mgrosperrin/commandlineparser)：MGR.CommandLineParser是一个多命令行解析器。
 
 ## 控制台
 
@@ -10841,6 +10851,7 @@ permalink: /csharp
 * [MarkdownMailer](https://github.com/half-ogre/MarkdownMailer)：MarkdownMailer是一个简单的库，用于发送带有Markdown正文的电子邮件，它可以根据Markdown创建文本和HTML视图。
 * [Api.Mailgun](https://github.com/Groxan/Api.Mailgun)：这是一个用于操作Mailgun API的库。
 * [Edi.TemplateEmail](https://github.com/EdiWang/Edi.TemplateEmail)：在XML中配置内容模板并发送电子邮件。
+* [EmailAddress](https://github.com/tallesl/net-EmailAddress)：MSDN、Reference Source、Phil Haack和JStedfast的电子邮件地址验证实现。
 
 ## SMTP服务器
 
@@ -11525,6 +11536,7 @@ permalink: /csharp
 * [SharpOS](https://github.com/sharpos/SharpOS)：SharpOS是完全使用C#编写的开源操作系统项目，高度重视安全性、可靠性和可维护性。
 * [SphereOS](https://github.com/LumaTechnologies/SphereOS)：SphereOS是一个用C#编写的操作系统，由Cosmos提供支持。
 * [RoseOS](https://github.com/Michael-K-GH/RoseOS)：RoseOS是一个用C#编写并用CoreRT编译成原生代码的UEFI加载器和操作系统内核。
+* [XenoAtom.Melody](https://github.com/XenoAtom/XenoAtom.Melody)：Melody是一个实验性的现代操作系统。
 
 ## CPU模拟器
 
@@ -11568,6 +11580,7 @@ permalink: /csharp
 * [Lury](https://github.com/lury-lang/lury)：Lury是一种面向初学者的全新编程语言。
 * [V#](https://github.com/bluechiperic/vsharp)：V# .NET是一种形式化可验证的语言，针对智能体人工智能进行了优化。
 * [VSharp](https://github.com/Funcieq/VSharp)：V#是一种解释型编程语言。
+* [Sharpest](https://github.com/AndrewChien/Sharpest)：面向.NET开发者的原生编程语言，以C#语法追求Rust级运行性能与内存占用。
 
 ## 编译器
 
@@ -11615,6 +11628,7 @@ permalink: /csharp
 * [UniversalToolchain](https://github.com/Misha1302/UniversalToolchain)：UniversalToolchain是一个.NET编译器和运行时框架，用于从包拥有的功能、贡献、类型化工件转换、后端和运行时提供程序组合语言实现。
 * [MrKWatkins.Ast](https://github.com/MrKWatkins/Ast)：用于构建编译器使用的抽象语法树的库。
 * [Zero C#](https://github.com/OnurGumus/zero-csharp)：Zero C#是一个零模式C#/F#编译器与运行库项目。
+* [MicroJit](https://github.com/sebastienros/microjit)：一个纯C#编写、内存安全、可嵌入的编译器后端，适用于.NET、NativeAOT和WebAssembly。
 
 ## 解释器
 
@@ -11751,6 +11765,7 @@ permalink: /csharp
 * [LanguageServer.NET](https://github.com/CXuesong/LanguageServer.NET)：这是一个基于.NET的语言服务器协议(LSP)基础架构库的实现。
 * [LanguageServerProtocol](https://github.com/matarillo/LanguageServerProtocol)：一个用于处理语言服务器协议的库。
 * [RDCore](https://github.com/rubberduck-vba/RDCore)：RDCore是一个正在不断发展的语言服务器(LSP)平台。
+* [SharpLsp](https://github.com/Nimblesite/SharpLsp)：SharpLsp为所有C#和F#编辑器带来完整的.NET开发体验。
 
 ## 原生开发
 
@@ -13492,6 +13507,7 @@ permalink: /csharp
 * [TurkishId](https://github.com/ssg/TurkishId)：用于土耳其共和国公民身份证号码的验证器、模型绑定器和生成工具。
 * [NumberValidators](https://github.com/fdstar/NumberValidators)：中国大陆证件、号码的验证类库。
 * [CountryValidator](https://github.com/anghelvalentin/CountryValidator)：Country Validator是一个.NET库，可以验证增值税代码、国家身份证号码以及个人和公司的税务识别号码。
+* [IdCheck](https://github.com/neo-doomx/id-check)：一个用于验证南非身份证的C#库。
 
 ## 银行账号解析
 
@@ -14347,6 +14363,7 @@ permalink: /csharp
 * [Xid.Net](https://github.com/Yortw/Xid.Net)：Xid.Net是一个全球唯一的ID生成器库，可以安全地直接在你的代码中使用。
 * [XOOM .NET UUID](https://github.com/vlingo-net/xoom-net-uuid)：.NET实现符合RFC4122规范的UUID生成。
 * [Huid](https://github.com/3F/Huid)：高速FNV-1a-128哈希UUID。
+* [SecurityDriven.Slug](https://github.com/sdrapkin/SecurityDriven.Slug)：快速Base57 ID生成器。
 
 ## 分布式ID
 
@@ -14841,6 +14858,7 @@ permalink: /csharp
 * [Lambda Parser](https://github.com/zhucai/lambda-parser)：这是一个用于在运行时解析代码的库。
 * [AltaSoft.Simpra](https://github.com/altasoft/Simpra)：Simpra是一种功能强大的表达式语言，专为在.NET应用程序中评估动态表达式而设计。
 * [Celly](https://github.com/bsidio/celly)：Google通用表达式语言(CEL)的原生C#/.NET实现。
+* [Alder](https://github.com/MartiSilvio/Alder)：Alder是一个用于.NET的C#表达式引擎。
 
 ## 表达式解析器
 
